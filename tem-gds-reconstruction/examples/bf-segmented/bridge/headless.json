@@ -1,0 +1,88 @@
+{
+  "gds_path": "nominal.gds",
+  "image_path": "tem_xz.png",
+  "mask": "materials.png",
+  "materials": [
+    {
+      "id": 0,
+      "name": "Air",
+      "color": [
+        240,
+        246,
+        250
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 1,
+      "name": "Crystalline silicon",
+      "color": [
+        60,
+        91,
+        148
+      ],
+      "lumerical": "Si (Silicon) - Palik"
+    },
+    {
+      "id": 2,
+      "name": "SOD trench fill",
+      "color": [
+        92,
+        176,
+        172
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 3,
+      "name": "Silicon oxide film",
+      "color": [
+        232,
+        156,
+        79
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    },
+    {
+      "id": 4,
+      "name": "Silicon nitride film",
+      "color": [
+        185,
+        106,
+        145
+      ],
+      "lumerical": "Si3N4 (Silicon Nitride) - Phillip"
+    },
+    {
+      "id": 5,
+      "name": "Photoresist",
+      "color": [
+        202,
+        192,
+        140
+      ],
+      "lumerical": ""
+    }
+  ],
+  "pixel_nm": [
+    4.995011037527593,
+    1.0
+  ],
+  "tem_anchor_px": [
+    226.0,
+    229.5
+  ],
+  "registration": {
+    "cell": "BF_ARRAY",
+    "layer": 1,
+    "datatype": 0,
+    "cut_direction": [
+      1.0,
+      0.0
+    ]
+  },
+  "accept_ambiguous": true,
+  "structure_type": "segmented_bf",
+  "bf_stripe_axis": "y",
+  "bf_mask_polarity": "silicon"
+}

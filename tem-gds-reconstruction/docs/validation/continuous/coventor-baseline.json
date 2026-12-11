@@ -1,0 +1,666 @@
+{
+  "registration": {
+    "method": "supplied_estimate",
+    "reconstruction_local_to_truth_translation_nm": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "reconstruction_local_to_truth_ccw_yaw_deg": 0
+  },
+  "sampling": "nearest containing reconstruction voxel at each truth voxel center in the common physical extent",
+  "truth_material_map": {},
+  "inputs": {
+    "project": {
+      "path": "verify-output\\coventor\\blind_candidate\\project.json",
+      "sha256": "c28be03c45de0007740a81095cf5262f9d756468ed0fad6fc157e453737a2044"
+    },
+    "gds": {
+      "path": "D:\\学习\\光学\\tem-gds-reconstruction\\verify-output\\coventor\\blind_input\\nominal.gds",
+      "sha256": "c363abeb2d99862ef9aee3c6ca00238e8cbfede111fb9451ee2ece80da25d521"
+    },
+    "input_tem_mask": {
+      "path": "D:\\学习\\光学\\tem-gds-reconstruction\\verify-output\\coventor\\blind_candidate\\section-labels.png",
+      "sha256": "0d6e395fa054ed27306070f5547701ab3bba91ea98433c1f5c38af98ff9007f8"
+    },
+    "reconstruction": {
+      "path": "verify-output\\coventor\\blind_candidate\\baseline\\volume.npz",
+      "sha256": "d9a88d4cf0d59763806f901fb0242836dc665e826aa93e15d3c9dca6836c4a54"
+    },
+    "truth": {
+      "path": "verify-output\\coventor\\truth\\volume.npz",
+      "sha256": "705743d8768ca66ce11ee3de96b445111231110a77b8ae1b9f315ad7db145af3"
+    }
+  },
+  "volume": {
+    "samples": 1220000,
+    "label_accuracy": 0.9744532786885246,
+    "solid_label_accuracy_on_solid_union": 0.9716663636363636,
+    "solid_union_iou": 1.0,
+    "mean_non_air_iou": 0.9086561848112781,
+    "materials": [
+      {
+        "id": 0,
+        "name": "Air",
+        "truth_samples": 120000,
+        "reconstruction_samples": 120000,
+        "intersection_samples": 120000,
+        "union_samples": 120000,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "truth_sampled_volume_nm3": 61440000.0,
+        "reconstruction_sampled_volume_nm3": 61440000.0
+      },
+      {
+        "id": 1,
+        "name": "Crystalline silicon",
+        "truth_samples": 390475,
+        "reconstruction_samples": 376591,
+        "intersection_samples": 376435,
+        "union_samples": 390631,
+        "iou": 0.9636587982008596,
+        "dice": 0.9814931179324856,
+        "f1": 0.9814931179324856,
+        "recall": 0.9640437928164415,
+        "precision": 0.9995857574928769,
+        "truth_sampled_volume_nm3": 199923200.0,
+        "reconstruction_sampled_volume_nm3": 192814592.0
+      },
+      {
+        "id": 2,
+        "name": "TEOS oxide fill",
+        "truth_samples": 519232,
+        "reconstruction_samples": 535241,
+        "intersection_samples": 518751,
+        "union_samples": 535722,
+        "iou": 0.9683212561739111,
+        "dice": 0.9839057045557354,
+        "f1": 0.9839057045557354,
+        "recall": 0.9990736318254653,
+        "precision": 0.9691914483382252,
+        "truth_sampled_volume_nm3": 265846784.0,
+        "reconstruction_sampled_volume_nm3": 274043392.0
+      },
+      {
+        "id": 3,
+        "name": "Silicon nitride liner",
+        "truth_samples": 90293,
+        "reconstruction_samples": 88168,
+        "intersection_samples": 73647,
+        "union_samples": 104814,
+        "iou": 0.7026446848703417,
+        "dice": 0.8253568006455192,
+        "f1": 0.8253568006455192,
+        "recall": 0.8156446236142336,
+        "precision": 0.8353030577987478,
+        "truth_sampled_volume_nm3": 46230016.0,
+        "reconstruction_sampled_volume_nm3": 45142016.0
+      },
+      {
+        "id": 4,
+        "name": "Hafnium oxide cap",
+        "truth_samples": 100000,
+        "reconstruction_samples": 100000,
+        "intersection_samples": 100000,
+        "union_samples": 100000,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0,
+        "truth_sampled_volume_nm3": 51200000.0,
+        "reconstruction_sampled_volume_nm3": 51200000.0
+      }
+    ],
+    "confusion_rows_truth_columns_reconstruction": [
+      [
+        120000,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        376435,
+        0,
+        14040,
+        0
+      ],
+      [
+        0,
+        0,
+        518751,
+        481,
+        0
+      ],
+      [
+        0,
+        156,
+        16490,
+        73647,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        100000
+      ]
+    ],
+    "truth_grid_samples": 1220000,
+    "common_spatial_samples": 1220000,
+    "truth_grid_coverage": 1.0
+  },
+  "measured_cut": {
+    "samples": 12200,
+    "label_accuracy": 0.9829508196721312,
+    "solid_label_accuracy_on_solid_union": 0.9810909090909091,
+    "solid_union_iou": 1.0,
+    "mean_non_air_iou": 0.933743738438195,
+    "materials": [
+      {
+        "id": 0,
+        "name": "Air",
+        "truth_samples": 1200,
+        "reconstruction_samples": 1200,
+        "intersection_samples": 1200,
+        "union_samples": 1200,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      {
+        "id": 1,
+        "name": "Crystalline silicon",
+        "truth_samples": 5148,
+        "reconstruction_samples": 5148,
+        "intersection_samples": 5096,
+        "union_samples": 5200,
+        "iou": 0.98,
+        "dice": 0.98989898989899,
+        "f1": 0.98989898989899,
+        "recall": 0.98989898989899,
+        "precision": 0.98989898989899
+      },
+      {
+        "id": 2,
+        "name": "TEOS oxide fill",
+        "truth_samples": 4008,
+        "reconstruction_samples": 4008,
+        "intersection_samples": 3956,
+        "union_samples": 4060,
+        "iou": 0.9743842364532019,
+        "dice": 0.9870259481037924,
+        "f1": 0.9870259481037924,
+        "recall": 0.9870259481037924,
+        "precision": 0.9870259481037924
+      },
+      {
+        "id": 3,
+        "name": "Silicon nitride liner",
+        "truth_samples": 844,
+        "reconstruction_samples": 844,
+        "intersection_samples": 740,
+        "union_samples": 948,
+        "iou": 0.7805907172995781,
+        "dice": 0.8767772511848341,
+        "f1": 0.8767772511848341,
+        "recall": 0.8767772511848341,
+        "precision": 0.8767772511848341
+      },
+      {
+        "id": 4,
+        "name": "Hafnium oxide cap",
+        "truth_samples": 1000,
+        "reconstruction_samples": 1000,
+        "intersection_samples": 1000,
+        "union_samples": 1000,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      }
+    ],
+    "confusion_rows_truth_columns_reconstruction": [
+      [
+        1200,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5096,
+        0,
+        52,
+        0
+      ],
+      [
+        0,
+        0,
+        3956,
+        52,
+        0
+      ],
+      [
+        0,
+        52,
+        52,
+        740,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1000
+      ]
+    ],
+    "anchor_nm": [
+      908.0,
+      252.0
+    ],
+    "direction": [
+      1.0,
+      0.0
+    ],
+    "s_bounds_nm": [
+      -800.0,
+      800.0
+    ],
+    "z_bounds_nm": [
+      0.0,
+      488.0
+    ],
+    "columns": 200,
+    "columns_overlapping_training_trace": 0,
+    "png": "measured_cut.png"
+  },
+  "observed_input_mask_resection": {
+    "samples": 12200,
+    "label_accuracy": 1.0,
+    "solid_label_accuracy_on_solid_union": 1.0,
+    "solid_union_iou": 1.0,
+    "mean_non_air_iou": 1.0,
+    "materials": [
+      {
+        "id": 0,
+        "name": "Air",
+        "truth_samples": 1200,
+        "reconstruction_samples": 1200,
+        "intersection_samples": 1200,
+        "union_samples": 1200,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      {
+        "id": 1,
+        "name": "Crystalline silicon",
+        "truth_samples": 5148,
+        "reconstruction_samples": 5148,
+        "intersection_samples": 5148,
+        "union_samples": 5148,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      {
+        "id": 2,
+        "name": "TEOS oxide fill",
+        "truth_samples": 4008,
+        "reconstruction_samples": 4008,
+        "intersection_samples": 4008,
+        "union_samples": 4008,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      {
+        "id": 3,
+        "name": "Silicon nitride liner",
+        "truth_samples": 844,
+        "reconstruction_samples": 844,
+        "intersection_samples": 844,
+        "union_samples": 844,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      },
+      {
+        "id": 4,
+        "name": "Hafnium oxide cap",
+        "truth_samples": 1000,
+        "reconstruction_samples": 1000,
+        "intersection_samples": 1000,
+        "union_samples": 1000,
+        "iou": 1.0,
+        "dice": 1.0,
+        "f1": 1.0,
+        "recall": 1.0,
+        "precision": 1.0
+      }
+    ],
+    "confusion_rows_truth_columns_reconstruction": [
+      [
+        1200,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5148,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        4008,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        844,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1000
+      ]
+    ],
+    "labeled_input_pixels": 12200,
+    "input_pixel_coverage": 1.0
+  },
+  "held_out_orthogonal_cuts": [
+    {
+      "samples": 6039,
+      "label_accuracy": 0.9422089749958602,
+      "solid_label_accuracy_on_solid_union": 0.9359044995408632,
+      "solid_union_iou": 1.0,
+      "mean_non_air_iou": 0.8333967158077309,
+      "materials": [
+        {
+          "id": 0,
+          "name": "Air",
+          "truth_samples": 594,
+          "reconstruction_samples": 594,
+          "intersection_samples": 594,
+          "union_samples": 594,
+          "iou": 1.0,
+          "dice": 1.0,
+          "f1": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "id": 1,
+          "name": "Crystalline silicon",
+          "truth_samples": 1916,
+          "reconstruction_samples": 1856,
+          "intersection_samples": 1818,
+          "union_samples": 1954,
+          "iou": 0.9303991811668373,
+          "dice": 0.9639448568398727,
+          "f1": 0.9639448568398727,
+          "recall": 0.9488517745302714,
+          "precision": 0.9795258620689655
+        },
+        {
+          "id": 2,
+          "name": "TEOS oxide fill",
+          "truth_samples": 2568,
+          "reconstruction_samples": 2559,
+          "intersection_samples": 2457,
+          "union_samples": 2670,
+          "iou": 0.9202247191011236,
+          "dice": 0.9584552369806905,
+          "f1": 0.9584552369806905,
+          "recall": 0.9567757009345794,
+          "precision": 0.9601406799531067
+        },
+        {
+          "id": 3,
+          "name": "Silicon nitride liner",
+          "truth_samples": 466,
+          "reconstruction_samples": 535,
+          "intersection_samples": 326,
+          "union_samples": 675,
+          "iou": 0.482962962962963,
+          "dice": 0.6513486513486514,
+          "f1": 0.6513486513486514,
+          "recall": 0.6995708154506438,
+          "precision": 0.6093457943925233
+        },
+        {
+          "id": 4,
+          "name": "Hafnium oxide cap",
+          "truth_samples": 495,
+          "reconstruction_samples": 495,
+          "intersection_samples": 495,
+          "union_samples": 495,
+          "iou": 1.0,
+          "dice": 1.0,
+          "f1": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      ],
+      "confusion_rows_truth_columns_reconstruction": [
+        [
+          594,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1818,
+          0,
+          98,
+          0
+        ],
+        [
+          0,
+          0,
+          2457,
+          111,
+          0
+        ],
+        [
+          0,
+          38,
+          102,
+          326,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          495
+        ]
+      ],
+      "anchor_nm": [
+        800.0,
+        252.0
+      ],
+      "direction": [
+        -0.0,
+        1.0
+      ],
+      "s_bounds_nm": [
+        -252.0,
+        548.0
+      ],
+      "z_bounds_nm": [
+        0.0,
+        488.0
+      ],
+      "columns": 100,
+      "columns_overlapping_training_trace": 1,
+      "png": "held_out_01.png",
+      "offset_from_tem_anchor_nm": -108.0
+    },
+    {
+      "samples": 6039,
+      "label_accuracy": 0.9711872826626925,
+      "solid_label_accuracy_on_solid_union": 0.9680440771349862,
+      "solid_union_iou": 1.0,
+      "mean_non_air_iou": 0.8931585411009244,
+      "materials": [
+        {
+          "id": 0,
+          "name": "Air",
+          "truth_samples": 594,
+          "reconstruction_samples": 594,
+          "intersection_samples": 594,
+          "union_samples": 594,
+          "iou": 1.0,
+          "dice": 1.0,
+          "f1": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        },
+        {
+          "id": 1,
+          "name": "Crystalline silicon",
+          "truth_samples": 2072,
+          "reconstruction_samples": 2002,
+          "intersection_samples": 2002,
+          "union_samples": 2072,
+          "iou": 0.9662162162162162,
+          "dice": 0.9828178694158075,
+          "f1": 0.9828178694158075,
+          "recall": 0.9662162162162162,
+          "precision": 1.0
+        },
+        {
+          "id": 2,
+          "name": "TEOS oxide fill",
+          "truth_samples": 2455,
+          "reconstruction_samples": 2559,
+          "intersection_samples": 2455,
+          "union_samples": 2559,
+          "iou": 0.9593591246580696,
+          "dice": 0.9792580773833267,
+          "f1": 0.9792580773833267,
+          "recall": 1.0,
+          "precision": 0.9593591246580696
+        },
+        {
+          "id": 3,
+          "name": "Silicon nitride liner",
+          "truth_samples": 423,
+          "reconstruction_samples": 389,
+          "intersection_samples": 319,
+          "union_samples": 493,
+          "iou": 0.6470588235294118,
+          "dice": 0.7857142857142857,
+          "f1": 0.7857142857142857,
+          "recall": 0.7541371158392435,
+          "precision": 0.8200514138817481
+        },
+        {
+          "id": 4,
+          "name": "Hafnium oxide cap",
+          "truth_samples": 495,
+          "reconstruction_samples": 495,
+          "intersection_samples": 495,
+          "union_samples": 495,
+          "iou": 1.0,
+          "dice": 1.0,
+          "f1": 1.0,
+          "recall": 1.0,
+          "precision": 1.0
+        }
+      ],
+      "confusion_rows_truth_columns_reconstruction": [
+        [
+          594,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          2002,
+          0,
+          70,
+          0
+        ],
+        [
+          0,
+          0,
+          2455,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          104,
+          319,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          495
+        ]
+      ],
+      "anchor_nm": [
+        1200.0,
+        252.0
+      ],
+      "direction": [
+        -0.0,
+        1.0
+      ],
+      "s_bounds_nm": [
+        -252.0,
+        548.0
+      ],
+      "z_bounds_nm": [
+        0.0,
+        488.0
+      ],
+      "columns": 100,
+      "columns_overlapping_training_trace": 1,
+      "png": "held_out_02.png",
+      "offset_from_tem_anchor_nm": 292.0
+    }
+  ]
+}

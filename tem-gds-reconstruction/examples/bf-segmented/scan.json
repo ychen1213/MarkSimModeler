@@ -1,0 +1,7 @@
+{
+  "values": {
+    "bf_segment_period_nm": [350, 450],
+    "bf_segment_width_nm": [90, 105]
+  },
+  "formats": ["npz"]
+}

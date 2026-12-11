@@ -1,0 +1,63 @@
+{
+  "figure_kind": "Material-colored virtual cross-section from a Coventor process simulation",
+  "nominal_gds": "nominal.gds",
+  "section_image": "section.png",
+  "pixel_nm": [
+    8.0,
+    8.0
+  ],
+  "z_datum": "lower image edge is z=0; columns increase along +x, rows decrease in z",
+  "section_orientation": "parallel to nominal GDS X (X-Z section)",
+  "materials": [
+    {
+      "id": 0,
+      "name": "Air",
+      "color": [
+        237,
+        242,
+        248
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 1,
+      "name": "Crystalline silicon",
+      "color": [
+        60,
+        91,
+        148
+      ],
+      "lumerical": "Si (Silicon) - Palik"
+    },
+    {
+      "id": 2,
+      "name": "TEOS oxide fill",
+      "color": [
+        92,
+        176,
+        172
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    },
+    {
+      "id": 3,
+      "name": "Silicon nitride liner",
+      "color": [
+        232,
+        156,
+        79
+      ],
+      "lumerical": "Si3N4 (Silicon Nitride) - Phillip"
+    },
+    {
+      "id": 4,
+      "name": "Hafnium oxide cap",
+      "color": [
+        185,
+        106,
+        145
+      ],
+      "lumerical": ""
+    }
+  ]
+}

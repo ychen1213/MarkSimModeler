@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "gds_path": "continuous.gds",
+  "image_path": "full.png",
+  "mask_path": "full-labels.png",
+  "cell": "MARK_ARRAY",
+  "layer": 1,
+  "datatype": 0,
+  "origin_nm": [
+    250.0,
+    -180.0
+  ],
+  "angle_deg": 17.0,
+  "period_nm": [
+    1440.0,
+    640.0
+  ],
+  "cut_anchor_nm": [
+    720.0,
+    151.0
+  ],
+  "cut_direction": [
+    1.0,
+    0.0
+  ],
+  "tem_anchor_px": [
+    179.5,
+    89.5
+  ],
+  "pixel_nm": [
+    4.0,
+    2.0
+  ],
+  "flip_x": false,
+  "spacing_nm": [
+    12.0,
+    10.0,
+    2.0
+  ],
+  "materials": [
+    {
+      "id": 0,
+      "name": "空气",
+      "color": [
+        244,
+        247,
+        250
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 1,
+      "name": "硅标记与衬底",
+      "color": [
+        67,
+        99,
+        157
+      ],
+      "lumerical": "Si (Silicon) - Palik"
+    },
+    {
+      "id": 2,
+      "name": "氧化硅沟槽填充",
+      "color": [
+        92,
+        164,
+        171
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    },
+    {
+      "id": 3,
+      "name": "氧化硅薄膜",
+      "color": [
+        244,
+        173,
+        86
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    },
+    {
+      "id": 4,
+      "name": "氮化硅薄膜",
+      "color": [
+        185,
+        117,
+        147
+      ],
+      "lumerical": "Si3N4 (Silicon Nitride) - Phillip"
+    },
+    {
+      "id": 5,
+      "name": "覆盖层（演示用玻璃）",
+      "color": [
+        200,
+        194,
+        151
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    }
+  ],
+  "depth_band_nm": [
+    -220.0,
+    0.0
+  ],
+  "profile_radius_nm": null,
+  "fallback_edges": {},
+  "film_reference_nm": [
+    720.0,
+    151.0
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "gds_path": "segmented.gds",
+  "image_path": "full.png",
+  "mask": "full-labels.png",
+  "pixel_nm": [4, 2],
+  "tem_anchor_px": [179.5, 89.5],
+  "registration": {
+    "cell": "MARK_ARRAY",
+    "layer": 1,
+    "datatype": 0,
+    "cut_direction": [1, 0]
+  },
+  "accept_ambiguous": true,
+  "spacing_nm": [12, 10, 2]
+}

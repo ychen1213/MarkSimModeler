@@ -1,0 +1,104 @@
+{
+  "application": "Ansys Lumerical FDTD 2025 R2",
+  "mode": "smooth_indexed",
+  "cad_nm_tolerance": 1e-08,
+  "surface_spacing_nm": [
+    17.958253968253967,
+    10.0,
+    2.0
+  ],
+  "import_seconds": 20.36011989999679,
+  "material_range_tests": [
+    {
+      "id": 1,
+      "material": "Si (Silicon) - Palik",
+      "vertices": 91059,
+      "bounds_nm": [
+        [
+          0.0,
+          0.0,
+          -340.0
+        ],
+        [
+          2262.74,
+          350.00000000000006,
+          0.011715158000015435
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "material": "<Object defined dielectric>",
+      "vertices": 85542,
+      "bounds_nm": [
+        [
+          0.0,
+          0.0,
+          -280.0255319245401
+        ],
+        [
+          2262.74,
+          350.00000000000006,
+          0.018340393058849717
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "material": "SiO2 (Glass) - Palik",
+      "vertices": 41536,
+      "bounds_nm": [
+        [
+          0.0,
+          0.0,
+          -3.662638824970714
+        ],
+        [
+          2262.74,
+          350.00000000000006,
+          5.024785453437802
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "material": "Si3N4 (Silicon Nitride) - Phillip",
+      "vertices": 35958,
+      "bounds_nm": [
+        [
+          0.0,
+          0.0,
+          4.970626128733728
+        ],
+        [
+          2262.74,
+          350.00000000000006,
+          21.036445263139118
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "material": "<Object defined dielectric>",
+      "vertices": 36266,
+      "bounds_nm": [
+        [
+          0.0,
+          0.0,
+          20.96638655883754
+        ],
+        [
+          2262.74,
+          350.00000000000006,
+          191.00905086374829
+        ]
+      ]
+    }
+  ],
+  "geometry_only_materials": [
+    2,
+    5
+  ],
+  "fsp": "bf_smooth.fsp",
+  "optical_solver_run": false
+}

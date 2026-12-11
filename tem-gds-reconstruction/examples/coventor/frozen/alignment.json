@@ -1,0 +1,19 @@
+{
+  "x_image_lower_edge_nm": 104.0,
+  "y_cut_nm": 260.0,
+  "z_image_lower_edge_nm": 0.0,
+  "x_image_first_pixel_center_nm": 108.0,
+  "cut_direction": [
+    1.0,
+    0.0
+  ],
+  "pixel_nm": [
+    8.0,
+    8.0
+  ],
+  "input_sha256": {
+    "calibration.json": "5c6cb95741306375382eb442c4fc59f419d316c57a333a23b48fd97a3701c2bb",
+    "nominal.gds": "c363abeb2d99862ef9aee3c6ca00238e8cbfede111fb9451ee2ece80da25d521",
+    "section.png": "1199e505adcaae14aae664620df77a377724c08819d6db5a4b9023ac4d7ddb57"
+  }
+}

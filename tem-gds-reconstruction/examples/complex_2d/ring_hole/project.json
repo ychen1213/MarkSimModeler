@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "gds_path": "nominal.gds",
+  "image_path": "tem-colored.png",
+  "mask_path": "tem-mask.png",
+  "cell": "ARRAY",
+  "layer": 1,
+  "datatype": 0,
+  "origin_nm": [
+    0.0,
+    0.0
+  ],
+  "angle_deg": 0,
+  "period_nm": [
+    248.0,
+    176.0
+  ],
+  "cut_anchor_nm": [
+    116.5,
+    85.5
+  ],
+  "cut_direction": [
+    1.0,
+    0.0
+  ],
+  "tem_anchor_px": [
+    116.0,
+    26.5
+  ],
+  "pixel_nm": [
+    1.0,
+    2.0
+  ],
+  "flip_x": false,
+  "spacing_nm": [
+    2.0,
+    2.0,
+    2.0
+  ],
+  "materials": [
+    {
+      "id": 0,
+      "name": "Air",
+      "color": [
+        242,
+        245,
+        248
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 1,
+      "name": "Silicon",
+      "color": [
+        66,
+        97,
+        144
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 2,
+      "name": "Silicon oxide",
+      "color": [
+        232,
+        149,
+        62
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 3,
+      "name": "Silicon nitride",
+      "color": [
+        77,
+        160,
+        144
+      ],
+      "lumerical": ""
+    }
+  ],
+  "depth_band_nm": [
+    0.0,
+    35.0
+  ],
+  "profile_radius_nm": null,
+  "fallback_edges": {},
+  "film_reference_nm": null
+}

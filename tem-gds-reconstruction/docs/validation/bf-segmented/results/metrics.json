@@ -1,0 +1,615 @@
+{
+  "slot-ordinary": {
+    "generic": {
+      "run_seconds": 5.367950399988331,
+      "metrics": {
+        "xz_inside_mark_agreement": 1.0,
+        "xz_inside_silicon_iou": null,
+        "xz_inside_sod_iou": 1.0,
+        "xz_outside_mark_agreement": 0.9994699646643109,
+        "xz_outside_silicon_iou": 0.9988926393873494,
+        "xz_outside_sod_iou": 0.9989953354861859,
+        "yz_mark_agreement": 0.8954948016942627,
+        "yz_silicon_iou": 0.88136426721453,
+        "yz_sod_iou": 0.5343092801312778,
+        "xy_mark_agreement": 0.950258588667816,
+        "xy_silicon_iou": 0.8804194763414885,
+        "xy_sod_iou": 0.9215157344233718,
+        "ordinary_silicon_cd_error_nm": 1.1850543917213567,
+        "ordinary_silicon_cd_mean_nm": 1069.832838213024,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 51.906045437042735,
+        "segment_width_mean_nm": 111.46033885252214,
+        "segment_width_truth_mean_nm": 59.5542934154794,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "segment_center_truth_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": []
+      }
+    },
+    "segmented_bf": {
+      "run_seconds": 3.5103970000054687,
+      "metrics": {
+        "xz_inside_mark_agreement": 0.9999936900555275,
+        "xz_inside_silicon_iou": null,
+        "xz_inside_sod_iou": 0.9999936900555275,
+        "xz_outside_mark_agreement": 0.9994699646643109,
+        "xz_outside_silicon_iou": 0.9988926393873494,
+        "xz_outside_sod_iou": 0.9989953354861859,
+        "yz_mark_agreement": 0.9806218713900655,
+        "yz_silicon_iou": 0.9784751924721985,
+        "yz_sod_iou": 0.8373070395215388,
+        "xy_mark_agreement": 0.9883754155038907,
+        "xy_silicon_iou": 0.972729913307713,
+        "xy_sod_iou": 0.9801407476711549,
+        "ordinary_silicon_cd_error_nm": 1.1850543917213567,
+        "ordinary_silicon_cd_mean_nm": 1069.832838213024,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 9.689064304967273,
+        "segment_width_mean_nm": 49.86522911051213,
+        "segment_width_truth_mean_nm": 59.5542934154794,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "segment_center_truth_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": [],
+        "segmented_bf": {
+          "parallel_axis": "y",
+          "mask_polarity": "silicon",
+          "phases": [
+            {
+              "start_nm": 0.0,
+              "stop_nm": 85.0,
+              "kind": "ordinary"
+            },
+            {
+              "start_nm": 85.0,
+              "stop_nm": 135.0,
+              "kind": "slot"
+            },
+            {
+              "start_nm": 135.0,
+              "stop_nm": 500.0,
+              "kind": "ordinary"
+            }
+          ],
+          "topology": "sod_slot",
+          "status": "ready",
+          "message": "横向 CD 与膜堆取自普通 TEM 切面。纵向桥槽按 GDS 分段，仅替换标记深度内的硅和 SOD。",
+          "si_id": 1,
+          "fill_id": 2,
+          "depth_band_nm": [
+            -280.0,
+            0.0
+          ],
+          "depth_source": "project",
+          "score_top_overlap_nm": 0.25,
+          "ordinary_phase_coverage": 1.0,
+          "transferable_ordinary_edges": 2,
+          "observed_transverse_crossings_nm": [
+            -531.9686754966887,
+            541.9586975717439
+          ]
+        },
+        "bf_phase_comparison": [
+          {
+            "kind": "ordinary",
+            "width_nm": 450.0,
+            "coordinate_nm": 360.0,
+            "seen_in_tem": true
+          },
+          {
+            "kind": "slot",
+            "width_nm": 50.0,
+            "coordinate_nm": 110.0,
+            "seen_in_tem": false
+          }
+        ],
+        "bf_segment_dimensions": {
+          "kind": "slot",
+          "period_nm": 500.0,
+          "width_nm": 50.0
+        },
+        "bf_tem_band_thickness_nm": {
+          "3": 5.0,
+          "4": 16.0,
+          "5": 170.0
+        }
+      }
+    }
+  },
+  "slot-segment": {
+    "generic": {
+      "run_seconds": 2.880055799992988,
+      "metrics": {
+        "xz_inside_mark_agreement": 1.0,
+        "xz_inside_silicon_iou": null,
+        "xz_inside_sod_iou": 1.0,
+        "xz_outside_mark_agreement": 0.5274293286219082,
+        "xz_outside_silicon_iou": 0.0,
+        "xz_outside_sod_iou": 0.5274293286219082,
+        "yz_mark_agreement": 0.1191085868309588,
+        "yz_silicon_iou": 0.0,
+        "yz_sod_iou": 0.1191085868309588,
+        "xy_mark_agreement": 0.5853485470459936,
+        "xy_silicon_iou": 0.0,
+        "xy_sod_iou": 0.5853485470459936,
+        "ordinary_silicon_cd_error_nm": 1069.3045609540634,
+        "ordinary_silicon_cd_mean_nm": 0.0,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 440.4457065845206,
+        "segment_width_mean_nm": 500.0,
+        "segment_width_truth_mean_nm": 59.5542934154794,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "segment_center_truth_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": [
+          "No measured GDS edge crossing was available. Off-cut sampling falls back to the observed stack."
+        ]
+      }
+    },
+    "segmented_bf": {
+      "run_seconds": 2.811179100011941,
+      "metrics": {
+        "xz_inside_mark_agreement": 1.0,
+        "xz_inside_silicon_iou": null,
+        "xz_inside_sod_iou": 1.0,
+        "xz_outside_mark_agreement": 0.5274293286219082,
+        "xz_outside_silicon_iou": 0.0,
+        "xz_outside_sod_iou": 0.5274293286219082,
+        "yz_mark_agreement": 0.1191085868309588,
+        "yz_silicon_iou": 0.0,
+        "yz_sod_iou": 0.1191085868309588,
+        "xy_mark_agreement": 0.5853485470459936,
+        "xy_silicon_iou": 0.0,
+        "xy_sod_iou": 0.5853485470459936,
+        "ordinary_silicon_cd_error_nm": 1069.3045609540634,
+        "ordinary_silicon_cd_mean_nm": 0.0,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 440.4457065845206,
+        "segment_width_mean_nm": 500.0,
+        "segment_width_truth_mean_nm": 59.5542934154794,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "segment_center_truth_ids": [
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": [
+          "No measured GDS edge crossing was available. Off-cut sampling falls back to the observed stack."
+        ],
+        "segmented_bf": {
+          "parallel_axis": "y",
+          "mask_polarity": "silicon",
+          "phases": [
+            {
+              "start_nm": 0.0,
+              "stop_nm": 85.0,
+              "kind": "ordinary"
+            },
+            {
+              "start_nm": 85.0,
+              "stop_nm": 135.0,
+              "kind": "slot"
+            },
+            {
+              "start_nm": 135.0,
+              "stop_nm": 500.0,
+              "kind": "ordinary"
+            }
+          ],
+          "topology": "sod_slot",
+          "status": "insufficient_reference",
+          "message": "TEM 需要穿过普通条纹区并同时覆盖硅台和 SOD 沟槽，以确定横向 CD。当前仅延续可见膜堆。"
+        },
+        "bf_phase_comparison": [
+          {
+            "kind": "ordinary",
+            "width_nm": 450.0,
+            "coordinate_nm": 360.0,
+            "seen_in_tem": false
+          },
+          {
+            "kind": "slot",
+            "width_nm": 50.0,
+            "coordinate_nm": 110.0,
+            "seen_in_tem": true
+          }
+        ],
+        "bf_segment_dimensions": {
+          "kind": "slot",
+          "period_nm": 500.0,
+          "width_nm": 50.0
+        },
+        "bf_tem_band_thickness_nm": {
+          "2": 280.0,
+          "3": 5.0,
+          "4": 16.0,
+          "5": 170.0
+        }
+      }
+    }
+  },
+  "bridge-ordinary": {
+    "generic": {
+      "run_seconds": 4.398326499998802,
+      "metrics": {
+        "xz_inside_mark_agreement": 0.5249053508329127,
+        "xz_inside_silicon_iou": 0.5249053508329127,
+        "xz_inside_sod_iou": 0.0,
+        "xz_outside_mark_agreement": 0.9994510348308935,
+        "xz_outside_silicon_iou": 0.9988659559990928,
+        "xz_outside_sod_iou": 0.9989594795005502,
+        "yz_mark_agreement": 0.7777335164835165,
+        "yz_silicon_iou": 0.35702932528013986,
+        "yz_sod_iou": 0.7472351640077181,
+        "xy_mark_agreement": 0.8835960858929057,
+        "xy_silicon_iou": 0.8220111801500385,
+        "xy_sod_iou": 0.7482659299318128,
+        "ordinary_silicon_cd_error_nm": 1.2136099192327143,
+        "ordinary_silicon_cd_mean_nm": 1069.8042826855124,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 77.79326923076924,
+        "segment_width_mean_nm": 43.19711538461539,
+        "segment_width_truth_mean_nm": 120.99038461538463,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "segment_center_truth_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": []
+      }
+    },
+    "segmented_bf": {
+      "run_seconds": 2.7685689000063576,
+      "metrics": {
+        "xz_inside_mark_agreement": 0.999987380111055,
+        "xz_inside_silicon_iou": 0.999987380111055,
+        "xz_inside_sod_iou": null,
+        "xz_outside_mark_agreement": 0.9994510348308935,
+        "xz_outside_silicon_iou": 0.9988659559990928,
+        "xz_outside_sod_iou": 0.9989594795005502,
+        "yz_mark_agreement": 0.9543131868131868,
+        "yz_silicon_iou": 0.8678375586108241,
+        "yz_sod_iou": 0.9347331240188383,
+        "xy_mark_agreement": 0.9761076379450938,
+        "xy_silicon_iou": 0.9634769601529065,
+        "xy_sod_iou": 0.935377150419056,
+        "ordinary_silicon_cd_error_nm": 1.2136099192327143,
+        "ordinary_silicon_cd_mean_nm": 1069.8042826855124,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 15.990384615384613,
+        "segment_width_mean_nm": 105.00000000000001,
+        "segment_width_truth_mean_nm": 120.99038461538463,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "segment_center_truth_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": [],
+        "segmented_bf": {
+          "parallel_axis": "y",
+          "mask_polarity": "silicon",
+          "phases": [
+            {
+              "start_nm": 0.0,
+              "stop_nm": 24.500000000000004,
+              "kind": "ordinary"
+            },
+            {
+              "start_nm": 24.500000000000004,
+              "stop_nm": 129.5,
+              "kind": "bridge"
+            },
+            {
+              "start_nm": 129.5,
+              "stop_nm": 350.0,
+              "kind": "ordinary"
+            }
+          ],
+          "topology": "si_bridge",
+          "status": "ready",
+          "message": "横向 CD 与膜堆取自普通 TEM 切面。纵向桥槽按 GDS 分段，仅替换标记深度内的硅和 SOD。",
+          "si_id": 1,
+          "fill_id": 2,
+          "depth_band_nm": [
+            -280.0,
+            0.0
+          ],
+          "depth_source": "project",
+          "score_top_overlap_nm": 0.25,
+          "ordinary_phase_coverage": 1.0,
+          "transferable_ordinary_edges": 2,
+          "observed_transverse_crossings_nm": [
+            -531.9686754966887,
+            541.9586975717439
+          ]
+        },
+        "bf_phase_comparison": [
+          {
+            "kind": "ordinary",
+            "width_nm": 245.0,
+            "coordinate_nm": 252.0,
+            "seen_in_tem": true
+          },
+          {
+            "kind": "bridge",
+            "width_nm": 105.0,
+            "coordinate_nm": 77.0,
+            "seen_in_tem": false
+          }
+        ],
+        "bf_segment_dimensions": {
+          "kind": "bridge",
+          "period_nm": 350.0,
+          "width_nm": 105.0
+        },
+        "bf_tem_band_thickness_nm": {
+          "3": 5.0,
+          "4": 16.0,
+          "5": 170.0
+        }
+      }
+    }
+  },
+  "bridge-segment": {
+    "generic": {
+      "run_seconds": 1.968479799979832,
+      "metrics": {
+        "xz_inside_mark_agreement": 1.0,
+        "xz_inside_silicon_iou": 1.0,
+        "xz_inside_sod_iou": null,
+        "xz_outside_mark_agreement": 0.4725706713780919,
+        "xz_outside_silicon_iou": 0.4725706713780919,
+        "xz_outside_sod_iou": 0.0,
+        "yz_mark_agreement": 0.3456868131868132,
+        "yz_silicon_iou": 0.3456868131868132,
+        "yz_sod_iou": 0.0,
+        "xy_mark_agreement": 0.6530035335689046,
+        "xy_silicon_iou": 0.6530035335689046,
+        "xy_sod_iou": 0.0,
+        "ordinary_silicon_cd_error_nm": 1193.4354390459362,
+        "ordinary_silicon_cd_mean_nm": 2262.74,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 229.0096153846154,
+        "segment_width_mean_nm": 350.0,
+        "segment_width_truth_mean_nm": 120.99038461538463,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "segment_center_truth_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": [
+          "No measured GDS edge crossing was available. Off-cut sampling falls back to the observed stack."
+        ]
+      }
+    },
+    "segmented_bf": {
+      "run_seconds": 1.9149037000024691,
+      "metrics": {
+        "xz_inside_mark_agreement": 1.0,
+        "xz_inside_silicon_iou": 1.0,
+        "xz_inside_sod_iou": null,
+        "xz_outside_mark_agreement": 0.4725706713780919,
+        "xz_outside_silicon_iou": 0.4725706713780919,
+        "xz_outside_sod_iou": 0.0,
+        "yz_mark_agreement": 0.3456868131868132,
+        "yz_silicon_iou": 0.3456868131868132,
+        "yz_sod_iou": 0.0,
+        "xy_mark_agreement": 0.6530035335689046,
+        "xy_silicon_iou": 0.6530035335689046,
+        "xy_sod_iou": 0.0,
+        "ordinary_silicon_cd_error_nm": 1193.4354390459362,
+        "ordinary_silicon_cd_mean_nm": 2262.74,
+        "ordinary_silicon_cd_truth_mean_nm": 1069.3045609540634,
+        "segment_width_error_nm": 229.0096153846154,
+        "segment_width_mean_nm": 350.0,
+        "segment_width_truth_mean_nm": 120.99038461538463,
+        "segment_center_material_agreement": 1.0,
+        "segment_center_material_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "segment_center_truth_ids": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "film_3_thickness_nm": 5.0,
+        "film_3_error_nm": 0.09999999999999964,
+        "film_4_thickness_nm": 16.0,
+        "film_4_error_nm": 0.1999999999999993,
+        "film_5_thickness_nm": 170.0,
+        "film_5_error_nm": 0.0
+      },
+      "diagnostics": {
+        "notes": [
+          "No measured GDS edge crossing was available. Off-cut sampling falls back to the observed stack."
+        ],
+        "segmented_bf": {
+          "parallel_axis": "y",
+          "mask_polarity": "silicon",
+          "phases": [
+            {
+              "start_nm": 0.0,
+              "stop_nm": 24.500000000000004,
+              "kind": "ordinary"
+            },
+            {
+              "start_nm": 24.500000000000004,
+              "stop_nm": 129.5,
+              "kind": "bridge"
+            },
+            {
+              "start_nm": 129.5,
+              "stop_nm": 350.0,
+              "kind": "ordinary"
+            }
+          ],
+          "topology": "si_bridge",
+          "status": "insufficient_reference",
+          "message": "TEM 需要穿过普通条纹区并同时覆盖硅台和 SOD 沟槽，以确定横向 CD。当前仅延续可见膜堆。"
+        },
+        "bf_phase_comparison": [
+          {
+            "kind": "ordinary",
+            "width_nm": 245.0,
+            "coordinate_nm": 252.0,
+            "seen_in_tem": false
+          },
+          {
+            "kind": "bridge",
+            "width_nm": 105.0,
+            "coordinate_nm": 77.0,
+            "seen_in_tem": true
+          }
+        ],
+        "bf_segment_dimensions": {
+          "kind": "bridge",
+          "period_nm": 350.0,
+          "width_nm": 105.0
+        },
+        "bf_tem_band_thickness_nm": {
+          "3": 5.0,
+          "4": 16.0,
+          "5": 170.0
+        }
+      }
+    }
+  }
+}

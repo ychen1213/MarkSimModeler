@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "gds_path": "nominal.gds",
+  "image_path": "section.png",
+  "mask_path": "section-labels.png",
+  "cell": "VALIDATION_MARK",
+  "layer": 1,
+  "datatype": 0,
+  "origin_nm": [
+    0.0,
+    0.0
+  ],
+  "angle_deg": 0.0,
+  "period_nm": [
+    1600.0,
+    800.0
+  ],
+  "cut_anchor_nm": [
+    908.0,
+    252.0
+  ],
+  "cut_direction": [
+    1.0,
+    0.0
+  ],
+  "tem_anchor_px": [
+    99.5,
+    60.5
+  ],
+  "pixel_nm": [
+    8.0,
+    8.0
+  ],
+  "flip_x": false,
+  "spacing_nm": [
+    4.0,
+    8.0,
+    8.0
+  ],
+  "materials": [
+    {
+      "id": 0,
+      "name": "Air",
+      "color": [
+        237,
+        242,
+        248
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 1,
+      "name": "Crystalline silicon",
+      "color": [
+        60,
+        91,
+        148
+      ],
+      "lumerical": "Si (Silicon) - Palik"
+    },
+    {
+      "id": 2,
+      "name": "TEOS oxide fill",
+      "color": [
+        92,
+        176,
+        172
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    },
+    {
+      "id": 3,
+      "name": "Silicon nitride liner",
+      "color": [
+        232,
+        156,
+        79
+      ],
+      "lumerical": "Si3N4 (Silicon Nitride) - Phillip"
+    },
+    {
+      "id": 4,
+      "name": "Hafnium oxide cap",
+      "color": [
+        185,
+        106,
+        145
+      ],
+      "lumerical": ""
+    }
+  ],
+  "depth_band_nm": [
+    112.0,
+    320.0
+  ],
+  "profile_radius_nm": null,
+  "fallback_edges": {},
+  "film_reference_nm": [
+    520.0,
+    252.0
+  ]
+}

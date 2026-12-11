@@ -1,0 +1,42 @@
+{
+  "voxel": {
+    "seconds": 0.13380140002118424,
+    "sampled_surface_nm": null,
+    "measured": {
+      "triangles": 58662,
+      "wall_non_axis_aligned_area_fraction": 0.0,
+      "median_boundary_error_nm": 3.3893533593443976,
+      "p95_boundary_error_nm": 7.8666262185551545,
+      "boundary_samples": 306
+    },
+    "holdout": {
+      "triangles": 58662,
+      "wall_non_axis_aligned_area_fraction": 0.0,
+      "median_boundary_error_nm": 3.812917540294663,
+      "p95_boundary_error_nm": 11.185740586013658,
+      "boundary_samples": 306
+    }
+  },
+  "continuous": {
+    "seconds": 5.454803400003584,
+    "sampled_surface_nm": [
+      6.0,
+      6.0,
+      3.0
+    ],
+    "measured": {
+      "triangles": 346746,
+      "wall_non_axis_aligned_area_fraction": 0.5291258823081403,
+      "median_boundary_error_nm": 0.6012187673555047,
+      "p95_boundary_error_nm": 2.0396261651304073,
+      "boundary_samples": 306
+    },
+    "holdout": {
+      "triangles": 346746,
+      "wall_non_axis_aligned_area_fraction": 0.5291258823081403,
+      "median_boundary_error_nm": 2.5106421990184202,
+      "p95_boundary_error_nm": 8.423582862911324,
+      "boundary_samples": 306
+    }
+  }
+}

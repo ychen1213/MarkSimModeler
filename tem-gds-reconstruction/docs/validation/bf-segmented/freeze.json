@@ -1,0 +1,40 @@
+{
+  "source": "Independent analytic geometry with BF-inspired nominal dimensions. Simulated grayscale, no measured TEM.",
+  "longitudinal_width_bias_nm": "7 + 12*(1-depth_fraction) + 3.5*cos(2*pi*x/period_x)",
+  "rotation_deg": 45.0,
+  "depth_band_nm": [
+    -280.0,
+    0.0
+  ],
+  "film_thickness_nm": [
+    5.1,
+    15.8,
+    170.0
+  ],
+  "inputs_sha256": {
+    "truth/slot-ordinary.npz": "0544fdfc86ed66570339fdce3d7a4924891934d9bfbe8b17cd2fde7553dcc9dc",
+    "inputs/slot-ordinary/generic.json": "985e3c31edbd2d3a99f26ebd059be1554c3c640436a4754d2b651341f64f785e",
+    "inputs/slot-ordinary/materials.png": "49fa60ac61fff828b11101125a4ac41b16dc0aba2272976552790acfb02d12be",
+    "inputs/slot-ordinary/nominal.gds": "3e924e0cca0d7b836afde1a8c6c561abf6dd52a2893077c1950372d88753fa69",
+    "inputs/slot-ordinary/project.json": "fe55fc8eb328e4ac4867800bdc5187d8c17ce5d01f28d3c40c2c0d90060e17a7",
+    "inputs/slot-ordinary/tem_xz.png": "74fdf995efbf1d38238af066da91b46a18824d97aa2f4bfe4aa87144b9972a1b",
+    "truth/slot-segment.npz": "0544fdfc86ed66570339fdce3d7a4924891934d9bfbe8b17cd2fde7553dcc9dc",
+    "inputs/slot-segment/generic.json": "e93b47c27799ad1c4070d1520b7a37bf953184fecbe079c636e05ea1495a0b09",
+    "inputs/slot-segment/materials.png": "9e2fe2dc83348a15f7704c04c61c4a03603aab24e0fbf10f49a305286fe5794a",
+    "inputs/slot-segment/nominal.gds": "ba273f60e05081efe7229cbd5301350421cdd74f204a9bb71f570574f4a4722b",
+    "inputs/slot-segment/project.json": "d2b7dbf9095fcbe124883beb6854276b2516bcb26555a01058edbfdd9bfc9f7e",
+    "inputs/slot-segment/tem_xz.png": "1f45aa5b53cdd8a93e244f9b16e27fa171f4f41fad61207fdff4f7f357291eeb",
+    "truth/bridge-ordinary.npz": "95c4451e400e38534782c3f6bfa8fff6a0ce20528ec37f1da4131343844813dd",
+    "inputs/bridge-ordinary/generic.json": "755f0b3090e8f088e321193b3f573207de2428d9305c1dbf70a01dbffefb5e90",
+    "inputs/bridge-ordinary/materials.png": "49fa60ac61fff828b11101125a4ac41b16dc0aba2272976552790acfb02d12be",
+    "inputs/bridge-ordinary/nominal.gds": "24bd1eab6506bfd52ddeea3e23a8876d5d8a99bc9b975905e9d861ee9b644e17",
+    "inputs/bridge-ordinary/project.json": "071602a431dfe1a7b400f0393293b23a270d395e982726fb21e535d827a0890d",
+    "inputs/bridge-ordinary/tem_xz.png": "596f9509baf1d4be524facc39076279d37cfad1276eeebc39c8bf0a208d50b87",
+    "truth/bridge-segment.npz": "95c4451e400e38534782c3f6bfa8fff6a0ce20528ec37f1da4131343844813dd",
+    "inputs/bridge-segment/generic.json": "a6779553d16c9092b4a1e3d0d5d39224562af1533b82e5dd6450a1d245a689ef",
+    "inputs/bridge-segment/materials.png": "315ab6a4feba9cca2085c3d255bb24f26bdbf6072c2aee4fecefeda72efc7528",
+    "inputs/bridge-segment/nominal.gds": "b7384ea68d602f24d2192c4b07dab5cc2cbfec41593b7cb461b8eef81679c623",
+    "inputs/bridge-segment/project.json": "4c99f0921b7a1c80b21bcba5838f7ef4abbe0ee25631c4e128790343ff4a62f9",
+    "inputs/bridge-segment/tem_xz.png": "1eb42628415530fe8e1f67c52c4fed45f1bb7a4273622f0fc3985f70e2dd58f0"
+  }
+}

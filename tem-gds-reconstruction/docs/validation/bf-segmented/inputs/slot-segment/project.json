@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "gds_path": "nominal.gds",
+  "image_path": "tem_xz.png",
+  "mask_path": "materials.png",
+  "cell": "BF_ARRAY",
+  "layer": 1,
+  "datatype": 0,
+  "origin_nm": [
+    270.0,
+    -120.0
+  ],
+  "angle_deg": 45.0,
+  "period_nm": [
+    2262.74,
+    500.0
+  ],
+  "cut_anchor_nm": [
+    1131.37,
+    110.0
+  ],
+  "cut_direction": [
+    1.0,
+    0.0
+  ],
+  "tem_anchor_px": [
+    226.0,
+    229.5
+  ],
+  "pixel_nm": [
+    4.995011037527593,
+    1.0
+  ],
+  "flip_x": false,
+  "spacing_nm": [
+    14.0,
+    9.0,
+    2.0
+  ],
+  "materials": [
+    {
+      "id": 0,
+      "name": "Air",
+      "color": [
+        240,
+        246,
+        250
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 1,
+      "name": "Crystalline silicon",
+      "color": [
+        60,
+        91,
+        148
+      ],
+      "lumerical": "Si (Silicon) - Palik"
+    },
+    {
+      "id": 2,
+      "name": "SOD trench fill",
+      "color": [
+        92,
+        176,
+        172
+      ],
+      "lumerical": ""
+    },
+    {
+      "id": 3,
+      "name": "Silicon oxide film",
+      "color": [
+        232,
+        156,
+        79
+      ],
+      "lumerical": "SiO2 (Glass) - Palik"
+    },
+    {
+      "id": 4,
+      "name": "Silicon nitride film",
+      "color": [
+        185,
+        106,
+        145
+      ],
+      "lumerical": "Si3N4 (Silicon Nitride) - Phillip"
+    },
+    {
+      "id": 5,
+      "name": "Photoresist",
+      "color": [
+        202,
+        192,
+        140
+      ],
+      "lumerical": ""
+    }
+  ],
+  "depth_band_nm": [
+    -280.0,
+    0.0
+  ],
+  "profile_radius_nm": null,
+  "fallback_edges": {},
+  "film_reference_nm": [
+    1086.1152,
+    110.0
+  ],
+  "surface_spacing_nm": [
+    18.0,
+    10.0,
+    2.0
+  ],
+  "surface_mode": "continuous",
+  "structure_type": "segmented_bf",
+  "bf_stripe_axis": "y",
+  "bf_mask_polarity": "silicon"
+}

@@ -1,0 +1,861 @@
+{
+  "cases": [
+    {
+      "case": "ring_hole",
+      "geometry": "Elliptical ring with a genuine interior hole",
+      "period_nm": [
+        248.0,
+        176.0
+      ],
+      "frozen_reconstruction_sha256": "70fc4679f6fc46f6eb406fad27b787cf7113b32166fe132900cd3ccd8c502540",
+      "continuous_input_pixel_accuracy": 1.0,
+      "voxel_input_pixel_accuracy": 0.9881404174573055,
+      "voxel_label_accuracy": 0.9895500905640848,
+      "non_air_mean_iou": 0.9452547522216225,
+      "per_material_iou": {
+        "Air": 0.9932907381761719,
+        "Silicon": 0.9889339219178908,
+        "Silicon oxide": 0.9281390998129195,
+        "Silicon nitride": 0.9186912349340569
+      },
+      "held_out_orthogonal_mean_iou": [
+        0.8533022984439107,
+        0.9275870389526454
+      ],
+      "same_z_probes": [
+        {
+          "xy_nm": [
+            116,
+            85
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 0,
+          "reconstruction_material_id": 0,
+          "truth_silicon_top_voxel_center_nm": -1.0,
+          "reconstruction_silicon_top_voxel_center_nm": -1.0
+        },
+        {
+          "xy_nm": [
+            159,
+            85
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            207,
+            85
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 0,
+          "reconstruction_material_id": 0,
+          "truth_silicon_top_voxel_center_nm": -1.0,
+          "reconstruction_silicon_top_voxel_center_nm": -1.0
+        }
+      ],
+      "topology_z_nm": 15.0,
+      "truth_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 2,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "reconstruction_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 2,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "mesh": {
+        "points": 80145,
+        "triangles": 169396,
+        "interface_material_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            65535
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            65535
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            65535
+          ],
+          [
+            3,
+            65535
+          ]
+        ]
+      },
+      "reconstruction_diagnostics": {
+        "cut_interval_nm": [
+          -116.5,
+          131.5
+        ],
+        "cut_period_nm": 248.0,
+        "tem_interval_nm": [
+          -116.5,
+          131.5
+        ],
+        "tem_cut_direct_fraction": 1.0,
+        "tem_cut_repeat_fraction": 0.0,
+        "tem_cut_inferred_fraction": 0.0,
+        "unknown_mask_fraction": 0.0,
+        "cut_trace_segments": 1,
+        "cut_trace_intervals_nm": [
+          [
+            -116.5,
+            131.5
+          ]
+        ],
+        "cut_repeat_comparison_samples": 0,
+        "cut_repeat_label_disagreement_fraction": null,
+        "profile_radius_nm": 26.4,
+        "nominal_crossings_nm": [
+          -60.400000000000006,
+          -26.41,
+          25.44526627218935,
+          59.464351005484495
+        ],
+        "measured_profile_positions_nm": [
+          -60.400000000000006,
+          -26.41,
+          25.44526627218935,
+          59.464351005484495
+        ],
+        "extension_edges": 837,
+        "notes": []
+      }
+    },
+    {
+      "case": "seam_bridge",
+      "geometry": "Connected bridge crossing both periodic boundaries",
+      "period_nm": [
+        248.0,
+        176.0
+      ],
+      "frozen_reconstruction_sha256": "7112f0d4f74acb068b161356db7f533b56f6326e78535804c6cbb39192706d92",
+      "continuous_input_pixel_accuracy": 1.0,
+      "voxel_input_pixel_accuracy": 0.9938330170777988,
+      "voxel_label_accuracy": 0.991067578057616,
+      "non_air_mean_iou": 0.9524749538107504,
+      "per_material_iou": {
+        "Air": 0.9945550270659647,
+        "Silicon": 0.99050477304712,
+        "Silicon oxide": 0.936819412967774,
+        "Silicon nitride": 0.930100675417357
+      },
+      "held_out_orthogonal_mean_iou": [
+        0.8261191916291836,
+        0.9452687727374357
+      ],
+      "same_z_probes": [
+        {
+          "xy_nm": [
+            1,
+            85
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            247,
+            85
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            19,
+            1
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            19,
+            175
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        }
+      ],
+      "topology_z_nm": 15.0,
+      "truth_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            54,
+            31
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            34,
+            93
+          ]
+        }
+      },
+      "reconstruction_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            55,
+            31
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            33,
+            93
+          ]
+        }
+      },
+      "mesh": {
+        "points": 77745,
+        "triangles": 162358,
+        "interface_material_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            65535
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            65535
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            65535
+          ],
+          [
+            3,
+            65535
+          ]
+        ]
+      },
+      "reconstruction_diagnostics": {
+        "cut_interval_nm": [
+          -0.5,
+          247.5
+        ],
+        "cut_period_nm": 248.0,
+        "tem_interval_nm": [
+          -0.5,
+          247.5
+        ],
+        "tem_cut_direct_fraction": 1.0,
+        "tem_cut_repeat_fraction": 0.0,
+        "tem_cut_inferred_fraction": 0.0,
+        "unknown_mask_fraction": 0.0,
+        "cut_trace_segments": 1,
+        "cut_trace_intervals_nm": [
+          [
+            -0.5,
+            247.5
+          ]
+        ],
+        "cut_repeat_comparison_samples": 0,
+        "cut_repeat_label_disagreement_fraction": null,
+        "profile_radius_nm": 26.4,
+        "nominal_crossings_nm": [
+          46.50000000000001,
+          209.5
+        ],
+        "measured_profile_positions_nm": [
+          46.50000000000001,
+          209.5
+        ],
+        "extension_edges": 126,
+        "notes": []
+      }
+    },
+    {
+      "case": "staggered_islands",
+      "geometry": "Three staggered islands with a lower, unseen third island",
+      "period_nm": [
+        248.0,
+        176.0
+      ],
+      "frozen_reconstruction_sha256": "cc1d18cd0ad412e05c176dec6c182d45ee2b53525266d5d209bbe07f2dda92b3",
+      "continuous_input_pixel_accuracy": 1.0,
+      "voxel_input_pixel_accuracy": 0.9876660341555977,
+      "voxel_label_accuracy": 0.9535293039503191,
+      "non_air_mean_iou": 0.8181651330598582,
+      "per_material_iou": {
+        "Air": 0.9567673233677755,
+        "Silicon": 0.9317178849394206,
+        "Silicon oxide": 0.7408156220720943,
+        "Silicon nitride": 0.7819618921680591
+      },
+      "held_out_orthogonal_mean_iou": [
+        0.9483799245092644,
+        0.6085057877375043
+      ],
+      "same_z_probes": [
+        {
+          "xy_nm": [
+            45,
+            63
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            118,
+            65
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            193,
+            131
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 17.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        }
+      ],
+      "topology_z_nm": 15.0,
+      "truth_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 3,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "reconstruction_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 3,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "mesh": {
+        "points": 81363,
+        "triangles": 171340,
+        "interface_material_pairs": [
+          [
+            0,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            65535
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            65535
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            65535
+          ],
+          [
+            3,
+            65535
+          ]
+        ]
+      },
+      "reconstruction_diagnostics": {
+        "cut_interval_nm": [
+          -45.5,
+          202.5
+        ],
+        "cut_period_nm": 248.0,
+        "tem_interval_nm": [
+          -45.5,
+          202.5
+        ],
+        "tem_cut_direct_fraction": 1.0,
+        "tem_cut_repeat_fraction": 0.0,
+        "tem_cut_inferred_fraction": 0.0,
+        "unknown_mask_fraction": 0.0,
+        "cut_trace_segments": 1,
+        "cut_trace_intervals_nm": [
+          [
+            -45.5,
+            202.5
+          ]
+        ],
+        "cut_repeat_comparison_samples": 0,
+        "cut_repeat_label_disagreement_fraction": null,
+        "profile_radius_nm": 26.4,
+        "nominal_crossings_nm": [
+          -26.5,
+          26.5,
+          43.500000000000014,
+          100.5
+        ],
+        "measured_profile_positions_nm": [
+          -26.5,
+          26.5,
+          43.500000000000014,
+          100.5
+        ],
+        "extension_edges": 108,
+        "notes": []
+      }
+    },
+    {
+      "case": "oblique_polygons",
+      "geometry": "Two non-Manhattan polygons measured along a wrapping oblique cut",
+      "period_nm": [
+        248.0,
+        176.0
+      ],
+      "frozen_reconstruction_sha256": "ab5c26d1056198c7f7bfe78d4701f944ec16a6b488b9edd56838d13734a0d7e6",
+      "continuous_input_pixel_accuracy": 1.0,
+      "voxel_input_pixel_accuracy": 0.9927601809954751,
+      "voxel_label_accuracy": 0.9950782732447818,
+      "non_air_mean_iou": 0.9734591443855994,
+      "per_material_iou": {
+        "Air": 0.9966589242193667,
+        "Silicon": 0.9955530511855992,
+        "Silicon oxide": 0.9660313472775927,
+        "Silicon nitride": 0.9587930346936063
+      },
+      "held_out_orthogonal_mean_iou": [
+        0.9820152519077298,
+        0.9798829811643771
+      ],
+      "same_z_probes": [
+        {
+          "xy_nm": [
+            66,
+            68
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            179,
+            106
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 1,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": 33.0
+        },
+        {
+          "xy_nm": [
+            125,
+            151
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 0,
+          "reconstruction_material_id": 0,
+          "truth_silicon_top_voxel_center_nm": -1.0,
+          "reconstruction_silicon_top_voxel_center_nm": -1.0
+        }
+      ],
+      "topology_z_nm": 15.0,
+      "truth_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 2,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "reconstruction_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 2,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "mesh": {
+        "points": 81807,
+        "triangles": 176010,
+        "interface_material_pairs": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            65535
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            1,
+            65535
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            65535
+          ],
+          [
+            3,
+            65535
+          ]
+        ]
+      },
+      "reconstruction_diagnostics": {
+        "cut_interval_nm": [
+          -127.06849530863265,
+          146.95747718302732
+        ],
+        "cut_period_nm": null,
+        "tem_interval_nm": [
+          -195.5,
+          194.5
+        ],
+        "tem_cut_direct_fraction": 1.0,
+        "tem_cut_repeat_fraction": 0.0,
+        "tem_cut_inferred_fraction": 0.0,
+        "unknown_mask_fraction": 0.0,
+        "cut_trace_segments": 3,
+        "cut_trace_intervals_nm": [
+          [
+            -195.5,
+            194.5
+          ]
+        ],
+        "cut_repeat_comparison_samples": 0,
+        "cut_repeat_label_disagreement_fraction": null,
+        "profile_radius_nm": 26.4,
+        "nominal_crossings_nm": [
+          -99.19057456539542,
+          -2.869982954458089,
+          34.04485810614585,
+          100.9491790052655
+        ],
+        "measured_profile_positions_nm": [
+          -99.19057456539542,
+          -2.869982954458089,
+          34.04485810614585,
+          100.9491790052655
+        ],
+        "extension_edges": 99,
+        "notes": [
+          "The cut crosses periodic boundaries; all covered phases are mapped into one unit cell."
+        ]
+      }
+    },
+    {
+      "case": "no_edge_cut",
+      "geometry": "Negative control with all patterned edges outside the TEM cut",
+      "period_nm": [
+        248.0,
+        176.0
+      ],
+      "frozen_reconstruction_sha256": "e09921140e6ff85ec1b48a81c938a7779b2a10c548c234ef7b5c00b6f9f32000",
+      "continuous_input_pixel_accuracy": 1.0,
+      "voxel_input_pixel_accuracy": 1.0,
+      "voxel_label_accuracy": 0.8362676815594273,
+      "non_air_mean_iou": 0.563673509714519,
+      "per_material_iou": {
+        "Air": 0.8263641600335149,
+        "Silicon": 0.6575021734826508,
+        "Silicon oxide": 0.4871929479187173,
+        "Silicon nitride": 0.5463254077421891
+      },
+      "held_out_orthogonal_mean_iou": [
+        0.4861700009932877,
+        0.5572863737332074
+      ],
+      "same_z_probes": [
+        {
+          "xy_nm": [
+            45,
+            63
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 0,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": -1.0
+        },
+        {
+          "xy_nm": [
+            118,
+            65
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 0,
+          "truth_silicon_top_voxel_center_nm": 33.0,
+          "reconstruction_silicon_top_voxel_center_nm": -1.0
+        },
+        {
+          "xy_nm": [
+            193,
+            131
+          ],
+          "z_nm": 15.0,
+          "truth_material_id": 1,
+          "reconstruction_material_id": 0,
+          "truth_silicon_top_voxel_center_nm": 17.0,
+          "reconstruction_silicon_top_voxel_center_nm": -1.0
+        }
+      ],
+      "topology_z_nm": 15.0,
+      "truth_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 3,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "reconstruction_topology": {
+        "silicon": {
+          "foreground_components_after_periodic_join": 0,
+          "opposite_face_contact_count_x_y": [
+            0,
+            0
+          ]
+        },
+        "complement": {
+          "foreground_components_after_periodic_join": 1,
+          "opposite_face_contact_count_x_y": [
+            88,
+            124
+          ]
+        }
+      },
+      "mesh": {
+        "points": 68345,
+        "triangles": 137952,
+        "interface_material_pairs": [
+          [
+            0,
+            3
+          ],
+          [
+            0,
+            65535
+          ],
+          [
+            1,
+            2
+          ],
+          [
+            1,
+            65535
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            2,
+            65535
+          ],
+          [
+            3,
+            65535
+          ]
+        ]
+      },
+      "reconstruction_diagnostics": {
+        "cut_interval_nm": [
+          -45.5,
+          202.5
+        ],
+        "cut_period_nm": 248.0,
+        "tem_interval_nm": [
+          -45.5,
+          202.5
+        ],
+        "tem_cut_direct_fraction": 1.0,
+        "tem_cut_repeat_fraction": 0.0,
+        "tem_cut_inferred_fraction": 0.0,
+        "unknown_mask_fraction": 0.0,
+        "cut_trace_segments": 1,
+        "cut_trace_intervals_nm": [
+          [
+            -45.5,
+            202.5
+          ]
+        ],
+        "cut_repeat_comparison_samples": 0,
+        "cut_repeat_label_disagreement_fraction": null,
+        "profile_radius_nm": 26.4,
+        "nominal_crossings_nm": [],
+        "measured_profile_positions_nm": [],
+        "extension_edges": 108,
+        "notes": [
+          "No measured GDS edge crossing was available. Off-cut sampling falls back to the observed stack."
+        ]
+      }
+    }
+  ]
+}
